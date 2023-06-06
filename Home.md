@@ -24,7 +24,13 @@ Por otro lado, la parte física es donde se conectan los dispositivos a cargar o
 
 <img src="https://github.com/FabrizioVal/Zapatilla-Electronica-Remota-Z.E.R./assets/133114947/bf0d843f-fc38-4f06-86a5-f68bc4dab72c" width="800" height="500" />
 
-## Contenidos
+A continuacion, se adjuntan material e sitios web relacionados con lo anteriormente nombrado:
+
+* [Sitio oficial de MQTT](https://mqtt.org/)
+
+* [Sitio oficial de EMQX](https://www.emqx.io/)
+
+## Contenido del proyecto
 
 Por ahora, las subramas de las cuales se compone este proyecto son: 
 
