@@ -28,9 +28,9 @@ Por otro lado, la parte física es donde se conectan los dispositivos a cargar o
 
 Por ahora, las subramas de las cuales se compone este proyecto son: 
 
-Codigo Android Studio
+[Codigo Android Studio](https://github.com/FabrizioVal/Zapatilla-Electronica-Remota-Z.E.R./wiki/Codigo-Android-Studio)
 
-Codigo Arduino
+[Codigo Arduino](https://github.com/FabrizioVal/Zapatilla-Electronica-Remota-Z.E.R./wiki/Codigo-Arduino)
 
-Esquematicos y PBC’s
+[Esquematicos-y-PBC´s](https://github.com/FabrizioVal/Zapatilla-Electronica-Remota-Z.E.R./wiki/Esquematicos-y-PBC%E2%80%99s)
 
