@@ -18,7 +18,7 @@ El proyecto se divide en 3 partes principales:
 2. Intermediario (Servidor)
 3. Aplicación Móvil
 
-Por un lado, la parte que el cliente usará para comunicarse con ZER es la Aplicación Móvil. Esta enviará mensajes para sobrescribir los estados de conexión existentes (Por ejemplo “ON” o “OFF”). Los mensajes son enviados y recibidos a través del protocolo de comunicación MQTT. La información enviada desde la parte móvil se almacena en un servidor, también llamado broker. 
+Por un lado, la parte que el cliente usará para comunicarse con ZER es la Aplicación Móvil. Esta enviará mensajes para sobrescribir los estados de conexión existentes (Por ejemplo “ON” o “OFF”). Los mensajes son enviados y recibidos a través del protocolo de comunicación MQTT. La información enviada desde la parte móvil se almacena en un servidor, también llamado broker. (En este caso, estaremos usando el broker "EMQX")
 
 Por otro lado, la parte física es donde se conectan los dispositivos a cargar o usar. La zapatilla tiene incorporado un microcontrolador, el cual actualiza los estados de conectividad en base a lo que se publica en el servidor.
 
