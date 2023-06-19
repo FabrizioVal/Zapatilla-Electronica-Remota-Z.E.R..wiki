@@ -40,3 +40,23 @@ Por ahora, las subramas de las cuales se compone este proyecto son:
 
 [Esquematicos-y-PBC´s](https://github.com/FabrizioVal/Zapatilla-Electronica-Remota-Z.E.R./wiki/Esquematicos-y-PBC%E2%80%99s)
 
+## Colaboradores
+
+Abajo se adjuntan las cuentas de los participantes de este trabajo:
+
+**Aplicacion Movil**
+
+[FabrizioVal](https://github.com/FabrizioVal)
+
+[Octaviolx](https://github.com/Octaviolx)
+
+**PCB's, Esquematicos y estructura fisica de Z.E.R.**
+
+[Pierini Franco](https://github.com/Pierini-Franco)
+
+[juanjopsk](https://github.com/juanjopsk)
+
+**Programacion de la parte fisica**
+
+[RodrigoSturm14](https://github.com/RodrigoSturm14)
+
