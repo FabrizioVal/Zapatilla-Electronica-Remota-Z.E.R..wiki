@@ -1,1 +1,0 @@
-Este es un proyecto en desarrollo, el cual todavia no se encuentra terminado.
